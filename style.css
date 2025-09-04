@@ -1,0 +1,274 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: sans-serif;
+    background-color: #f0f2f5;
+    color: #333;
+    line-height: 1.6;
+}
+
+.container-curriculo {
+    display: flex;
+    width: 90%;
+    margin: 20px auto;
+    background-color: #fff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.coluna-esquerda {
+    width: 30%;
+    padding: 30px;
+    background-color: #f8f9fa;
+    border-right: 5px solid #ddd;
+}
+
+.coluna-direita {
+    width: 70%;
+    padding: 30px;
+}
+
+.foto-perfil {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+ 
+    display: block;
+    margin: 0 auto 20px auto;
+    border: 4px solid #7ddcff;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.cabecalho-informacoes-pessoais {
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+.cabecalho-informacoes-pessoais h1 {
+    font-size: 2.2em;
+    color: #0056b3;
+    margin-bottom: 10px;
+}
+
+.cabecalho-informacoes-pessoais h3 {
+    font-size: 1em;
+    color: #555;
+    margin-bottom: 5px;
+    font-weight: normal;
+}
+
+.cabecalho-informacoes-pessoais h3 a {
+    color: #007bff;
+    text-decoration: none;
+}
+
+.cabecalho-informacoes-pessoais h3 a:hover {
+    text-decoration: underline;
+}
+
+.secao-habilidades {
+    margin-top: 20px;
+    background-color: #e9ecef;
+    padding: 20px;
+    border-radius: 5px;
+}
+
+.secao-habilidades h2 {
+    font-size: 1.5em;
+    color: #0056b3;
+    margin-bottom: 15px;
+    border-bottom: 1px solid #ccc;
+    padding-bottom: 10px;
+}
+
+.item-habilidade {
+    margin-bottom: 15px;
+}
+
+.item-habilidade:last-child {
+    margin-bottom: 0;
+}
+
+.item-habilidade h3 {
+    font-size: 1.1em;
+    margin-bottom: 5px;
+    color: #444;
+}
+
+progress {
+    width: 100%;
+    height: 10px;
+    border-radius: 5px;
+    border: none;
+}
+
+progress::-webkit-progress-bar {
+    background-color: #ddd;
+    border-radius: 5px;
+}
+
+progress::-webkit-progress-value {
+    background-color: #28a745;
+    border-radius: 5px;
+}
+progress::-moz-progress-bar {
+    background-color: #28a745;
+    border-radius: 5px;
+}
+
+.secao-academica {
+    padding-bottom: 20px;
+    margin-bottom: 40px;
+}
+
+.secao-academica h2, .secao-experiencia h2, .secao-projetos h2 {
+    color: #333;
+    font-size: 2em;
+    margin-bottom: 25px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #eee;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.item-educacao {
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px dashed #cfd8dc;
+}
+
+.item-educacao:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.info-educacao {
+    margin-bottom: 10px;
+}
+
+.item-educacao h3 {
+    color: #007bff;
+    font-size: 1.5em;
+    margin-bottom: 5px;
+}
+
+.item-educacao h4 {
+    color: #607d8b;
+    font-size: 1em;
+    margin-bottom: 8px;
+    font-weight: normal;
+}
+
+.status-educacao {
+    color: #28a745;
+    font-weight: bold;
+    font-size: 0.95em;
+    margin-bottom: 15px;
+}
+
+.descricao-educacao p {
+    color: #495057;
+    font-size: 1em;
+    line-height: 1.7;
+    margin-top: 0;
+}
+
+.descricao-educacao p strong {
+    color: #34495e;
+    font-weight: bold;
+}
+
+.secao-experiencia {
+    padding-top: 20px;
+    margin-bottom: 40px;
+}
+
+.item-experiencia {
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px dashed #cfd8dc;
+}
+
+.item-experiencia:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.item-experiencia h3 {
+    color: #007bff;
+    font-size: 1.4em;
+    margin-bottom: 5px;
+}
+
+.periodo-experiencia {
+    color: #607d8b;
+    font-size: 1em;
+    margin-bottom: 10px;
+}
+
+.item-experiencia p {
+    color: #495057;
+    font-size: 0.95em;
+    line-height: 1.6;
+    margin-top: 0;
+}
+
+
+
+.item-projeto {
+    margin-bottom: 30px;
+    padding-bottom: 20px;
+    border-bottom: 1px dashed #cfd8dc;
+}
+
+.item-projeto:last-child {
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+.item-projeto h3 {
+    color: #007bff;
+    font-size: 1.4em;
+    margin-bottom: 10px;
+}
+
+.item-projeto p {
+    color: #495057;
+    font-size: 0.95em;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+.link-projeto a {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+
+.secao-academica {
+    padding: 20px;
+    margin-bottom: 40px;
+    border: 1px solid #dcdcdc; 
+    border-radius: 8px; 
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08); 
+}
+
+
+
+
+.secao-projetos {
+    padding: 20px; 
+    margin-bottom: 0;
+    border: 1px solid #dcdcdc; 
+    border-radius: 8px; 
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08); 
+}
