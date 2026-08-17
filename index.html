@@ -1,114 +1,296 @@
 <!DOCTYPE html>
 <html lang="pt-br">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Currículo - Luiz Otávio</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Luiz Otávio Carvalho Costa — Currículo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#FCFCFA;
+    --ink:#17191C;
+    --muted:#5E6266;
+    --rule:#E3E2DC;
+    --accent:#1F5F5B;
+    --accent-soft:#EAF1EF;
+    --sans:'Inter',system-ui,sans-serif;
+    --display:'Bricolage Grotesque','Inter',sans-serif;
+    --mono:'JetBrains Mono',ui-monospace,monospace;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:var(--sans);
+    font-size:15px;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(31,95,91,.3)}
+  a:hover{border-bottom-color:var(--accent)}
+  a:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
+
+  .folha{
+    max-width:960px;
+    margin:0 auto;
+    padding:56px 40px 72px;
+    display:grid;
+    grid-template-columns:270px 1fr;
+    gap:56px;
+  }
+
+  .identidade{position:sticky;top:56px;align-self:start}
+  .nome{
+    font-family:var(--display);
+    font-weight:600;
+    font-size:38px;
+    line-height:1.05;
+    letter-spacing:-.025em;
+    margin-bottom:12px;
+  }
+  .cargo{
+    font-family:var(--mono);
+    font-size:12px;
+    letter-spacing:.02em;
+    color:var(--accent);
+    margin-bottom:26px;
+  }
+  .contato{list-style:none;font-size:13.5px;line-height:2;color:var(--muted)}
+  .contato span{
+    font-family:var(--mono);font-size:10.5px;
+    text-transform:uppercase;letter-spacing:.09em;
+    color:#9A9C9E;display:block;margin-top:12px;
+  }
+
+  .bloco-lateral{margin-top:38px}
+  .rotulo{
+    font-family:var(--mono);
+    font-size:10.5px;
+    text-transform:uppercase;
+    letter-spacing:.11em;
+    color:#9A9C9E;
+    padding-bottom:8px;
+    border-bottom:1px solid var(--rule);
+    margin-bottom:14px;
+  }
+  .grupo{margin-bottom:15px}
+  .grupo dt{
+    font-family:var(--mono);
+    font-size:11px;
+    color:var(--muted);
+    margin-bottom:4px;
+  }
+  .grupo dd{font-size:13.5px;line-height:1.55}
+
+  .secao{margin-bottom:44px}
+  .titulo-secao{
+    font-family:var(--display);
+    font-weight:600;
+    font-size:15px;
+    letter-spacing:.01em;
+    padding-bottom:9px;
+    border-bottom:1.5px solid var(--ink);
+    margin-bottom:26px;
+  }
+
+  .entrada{
+    position:relative;
+    padding-left:26px;
+    padding-bottom:26px;
+    border-left:1px solid var(--rule);
+  }
+  .entrada:last-child{border-left-color:transparent;padding-bottom:0}
+  .entrada::before{
+    content:"";position:absolute;left:-4px;top:7px;
+    width:7px;height:7px;background:var(--accent);border-radius:1px;
+  }
+  .quando{
+    font-family:var(--mono);
+    font-size:11px;
+    color:var(--muted);
+    letter-spacing:.01em;
+    margin-bottom:3px;
+  }
+  .atual{
+    display:inline-block;
+    background:var(--accent-soft);
+    color:var(--accent);
+    padding:1px 6px;
+    border-radius:2px;
+    margin-left:5px;
+  }
+  .cargo-titulo{
+    font-family:var(--display);
+    font-weight:600;
+    font-size:17px;
+    letter-spacing:-.01em;
+    margin-bottom:1px;
+  }
+  .onde{font-size:13.5px;color:var(--muted);margin-bottom:9px}
+  .entrada p{font-size:14px;max-width:60ch}
+  .entrada ul{margin-top:7px;padding-left:17px;font-size:14px;max-width:60ch}
+  .entrada li{margin-bottom:4px}
+
+  .pilha{
+    font-family:var(--mono);
+    font-size:11px;
+    color:var(--muted);
+    margin-top:9px;
+  }
+  .links-projeto{margin-top:8px;font-size:13px;display:flex;gap:16px;flex-wrap:wrap}
+
+  @media (max-width:760px){
+    .folha{grid-template-columns:1fr;gap:36px;padding:36px 22px 48px}
+    .identidade{position:static}
+    .nome{font-size:31px}
+  }
+  @media print{
+    body{font-size:10.5pt}
+    .folha{padding:0;gap:34px;max-width:none;grid-template-columns:230px 1fr}
+    .identidade{position:static}
+    .entrada{padding-bottom:16px;break-inside:avoid}
+    .secao{margin-bottom:26px;break-inside:avoid}
+    a{color:var(--ink);border:none}
+  }
+</style>
 </head>
 <body>
-    <main class="container-curriculo">
-        <div class="coluna-esquerda">
-            <header class="cabecalho-informacoes-pessoais">
-                <img src="WhatsApp Image 2025-06-18 at 15.59.04 (1).jpeg" alt="Sua Foto de Perfil" class="foto-perfil">
-                <h1>Luiz Otávio Carvalho Costa</h1>
-                <h3>Email: <a href="mailto:oluiz2721@gmail.com">oluiz2721@gmail.com</a></h3>
-                <h3>Idade: 20</h3>
-                <h3>Cidade: Pouso Alegre</h3>
-            </header>
+<main class="folha">
 
-            <section class="secao-habilidades">
-                <h2>Habilidades</h2>
-                <div class="item-habilidade">
-                    <h3>HTML</h3>
-                    <progress value="40" max="100"></progress>
-                </div>
-                <div class="item-habilidade">
-                    <h3>Java</h3>
-                    <progress value="30" max="100"></progress>
-                </div>
-                <div class="item-habilidade">
-                    <h3>Banco de Dados</h3>
-                    <progress value="50" max="100"></progress>
-                </div>
-                <div class="item-habilidade">
-                    <h3>Python</h3>
-                    <progress value="50" max="100"></progress>
-                </div>
-                <div class="item-habilidade">
-                    <h3>C</h3>
-                    <progress value="30" max="100"></progress>
-                </div>
-                <div class="item-habilidade">
-                    <h3>SQL</h3>
-                    <progress value="20" max="100"></progress>
-                </div>
-            </section>
-        </div>
+  <aside class="identidade">
+    <h1 class="nome">Luiz Otávio<br>Carvalho Costa</h1>
+    <p class="cargo">Analista de Suporte Técnico</p>
 
-        <div class="coluna-direita">
-            <section class="secao-academica">
-                <h2>Acadêmico</h2>
+    <ul class="contato">
+      <li>Pouso Alegre, MG</li>
+      <li><span>Perfis</span></li>
+      <li><a href="https://github.com/LuizOtavio22">github.com/LuizOtavio22</a></li>
+      <li><a href="https://www.linkedin.com/in/luiz-ot%C3%A1vio-carvalho-costa">linkedin.com/in/luiz-otávio</a></li>
+    </ul>
 
-                <div class="item-educacao">
-                    <div class="info-educacao">
-                        <h3>Ensino Médio Completo</h3>
-                        <h4>Escola Estadual Monsenhor José Paulino / 2020-2022</h4>
-                        <p class="status-educacao">Status: Concluído</p>
-                    </div>
-                    <div class="descricao-educacao">
-                        <p>Na Escola Monsenhor José Paulino, completei o ensino médio, desenvolvendo habilidades em diversas áreas do conhecimento. Minha formação abrangeu Linguagens (Português e Inglês), Matemática,Ciências da Natureza (Biologia, Química e Física) e Ciências Humanas (História, Geografia, Sociologia e Filosofia). Essa base ampla me proporcionou um bom desenvolvimento em raciocínio lógico, capacidade analítica e compreensão do mundo.</p>
-                    </div>
-                </div>
+    <section class="bloco-lateral">
+      <h2 class="rotulo">Tecnologias</h2>
+      <dl>
+        <div class="grupo"><dt>Linguagens</dt><dd>Python, JavaScript, Java, C, SQL</dd></div>
+        <div class="grupo"><dt>Web</dt><dd>React, Flask, HTML, CSS</dd></div>
+        <div class="grupo"><dt>Dados</dt><dd>SQLite, MySQL</dd></div>
+        <div class="grupo"><dt>Infra</dt><dd>Linux, Docker, Git, Redes, SNMP, Active Directory</dd></div>
+      </dl>
+    </section>
 
-                <div class="item-educacao">
-                    <div class="info-educacao">
-                        <h3>Curso Técnico em Informática</h3>
-                        <h4>Senac Sul de Minas / 2023-2024</h4>
-                        <p class="status-educacao">Status: Concluído</p>
-                    </div>
-                    <div class="descricao-educacao">
-                        <p>No Curso Técnico em Informática, desenvolvi habilidades sólidas em montagem e manutenção de computadores e infraestrutura de redes, com diplomas de reconhecimento da Cisco. Adquiri conhecimentos em programação web básica,Python,sistemas Linux e banco de dados básico, preparando-me para atuar em diversas frentes da tecnologia.</p>
-                    </div>
-                </div>
+    <section class="bloco-lateral">
+      <h2 class="rotulo">Idiomas</h2>
+      <dl>
+        <div class="grupo"><dt>Português</dt><dd>Nativo</dd></div>
+        <div class="grupo"><dt>Inglês</dt><dd>Leitura técnica</dd></div>
+      </dl>
+    </section>
+  </aside>
 
-                <div class="item-educacao">
-                    <div class="info-educacao">
-                        <h3>Bacharelado em Sistemas de Informação</h3>
-                        <h4>Univás - Universidade do Vale do Sapucaí / 2024-2027</h4>
-                        <p class="status-educacao">Status: Cursando (4º Período - Previsão de Conclusão: 2027)</p>
-                    </div>
-                    <div class="descricao-educacao">
-                        <p>Atualmente no 3º período do Bacharelado em Sistemas de Informação, já obtive conhecimentos fundamentais sobre o funcionamento de computadores,sistemas Linux e redes. Desenvolvi habilidades básicas em programação com C,Python e Java**, além de familiaridade com Front-end (HTML, CSS) e noções de banco de dados.</p>
-                    </div>
-                </div>
-            </section>
+  <div>
+    <section class="secao">
+      <h2 class="titulo-secao">Resumo</h2>
+      <p style="max-width:62ch">Atuo com suporte técnico e infraestrutura de TI — redes, servidores e administração de
+      ambientes corporativos. Em paralelo, desenvolvo aplicações em Python e JavaScript, com foco em resolver problemas
+      reais do dia a dia da operação. Curso Sistemas de Informação e mantenho um laboratório próprio em Linux, onde
+      estudo containers, redes e serviços na prática.</p>
+    </section>
 
-            <section class="secao-experiencia">
-                <h2>Experiência Profissional</h2>
+    <section class="secao">
+      <h2 class="titulo-secao">Experiência</h2>
 
-                <div class="item-experiencia">
-                    <h3>Vendedor nas Lojas Portinhola</h3>
-                    <p class="periodo-experiencia">2023 - 2024</p>
-                    <p>Como vendedor na Portinho, adquiri e aprimorei habilidades essenciais de comunicação, negociação e atendimento ao cliente, focando na satisfação do consumidor e no alcance de metas de vendas.</p>
-                </div>
+      <article class="entrada">
+        <p class="quando">Set 2025 — presente <span class="atual">atual</span></p>
+        <h3 class="cargo-titulo">Analista de Suporte Técnico</h3>
+        <p class="onde">Techub · Pouso Alegre, MG · Presencial</p>
+        <ul>
+          <li>Suporte a usuários e manutenção de infraestrutura de rede e servidores.</li>
+          <li>Administração de Active Directory: contas, grupos, unidades organizacionais e políticas.</li>
+          <li>Gestão de ambiente de impressão corporativa, incluindo monitoramento e controle de insumos.</li>
+          <li>Desenvolvimento de automações internas em Python para reduzir tarefas manuais recorrentes.</li>
+        </ul>
+      </article>
 
-                <div class="item-experiencia">
-                    <h3>Aprendiz na Ambev</h3>
-                    <p class="periodo-experiencia">2024 - Atual</p>
-                    <p>Atuo na área de logística de uma das maiores empresas do setor, onde estou desenvolvendo conhecimentos práticos em organização de planilhas,controle de estoque, fluxo de materiais e rotinas operacionais. Contribuo para a otimização de processos e aprendo sobre a gestão da cadeia de suprimentos em larga escala.</p>
-                </div>
-            </section>
+      <article class="entrada">
+        <p class="quando">Set 2024 — Ago 2025</p>
+        <h3 class="cargo-titulo">Aprendiz — Logística</h3>
+        <p class="onde">Ambev · Minas Gerais</p>
+        <p>Atuação em rotinas de controle de estoque, fluxo de materiais e organização de planilhas em uma operação
+        de larga escala, com contato direto com processos de cadeia de suprimentos.</p>
+      </article>
 
-            <section class="secao-projetos">
-                <h2>Projetos</h2>
-                <div class="item-projeto">
-                    <h3>Clínica Odontológica</h3>
-                    <p>Sistema de Gerenciamento 'Clínica Sorriso Brilhante': Solução web completa desenvolvida com HTML ,CSS e JavaScript. O sistema oferece funcionalidades para agendamento, gestão financeira e catálogo, demonstrando minha capacidade de criar ferramentas que aprimoram a organização e a experiência do usuário em ambientes clínicos.</p>
-                    <p class="link-projeto"><a href="https://luizotavio22.github.io/clinica/">Projeto Clínica</a></p>
-                </div>
-            </section>
-        </div>
-    </main>
+      <article class="entrada">
+        <p class="quando">Nov 2024 — Abr 2025</p>
+        <h3 class="cargo-titulo">Vendedor</h3>
+        <p class="onde">Portinhola · Pouso Alegre, MG</p>
+        <p>Atendimento ao cliente, negociação e cumprimento de metas de venda.</p>
+      </article>
+    </section>
+
+    <section class="secao">
+      <h2 class="titulo-secao">Projetos</h2>
+
+      <article class="entrada">
+        <h3 class="cargo-titulo">Monitoramento SNMP</h3>
+        <p>Aplicação em Python que coleta telemetria de dispositivos de rede via SNMP, armazena o histórico em SQLite,
+        calcula o consumo médio de insumos e gera um dashboard com os indicadores. Alertas automáticos por Telegram
+        quando algum limite é atingido. Arquitetura MVC com camadas separadas de serviço, modelo e visualização.</p>
+        <p class="pilha">Python · SQLite · SNMP · HTML/CSS/JS</p>
+        <p class="links-projeto">
+          <a href="https://github.com/LuizOtavio22/Monitoramento-SNMP-Impressoras">Ver código</a>
+        </p>
+      </article>
+
+      <article class="entrada">
+        <h3 class="cargo-titulo">NASA API Explorer</h3>
+        <p>Aplicação web em React para explorar imagens e dados da API pública da NASA, com roteamento entre páginas
+        e consumo de API externa. Desenvolvido em dupla, com deploy contínuo.</p>
+        <p class="pilha">React · Vite · React Router</p>
+        <p class="links-projeto">
+          <a href="https://github.com/LuizOtavio22/Nasa-api-explorer">Ver código</a>
+        </p>
+      </article>
+
+      <article class="entrada">
+        <h3 class="cargo-titulo">Clínica Sorriso Brilhante</h3>
+        <p>Sistema web de gerenciamento para clínica odontológica, com agendamento, controle financeiro e catálogo
+        de serviços.</p>
+        <p class="pilha">HTML · CSS · JavaScript</p>
+        <p class="links-projeto">
+          <a href="https://luizotavio22.github.io/clinica/">Ver online</a>
+        </p>
+      </article>
+    </section>
+
+    <section class="secao">
+      <h2 class="titulo-secao">Formação</h2>
+
+      <article class="entrada">
+        <p class="quando">2024 — 2027 <span class="atual">cursando</span></p>
+        <h3 class="cargo-titulo">Bacharelado em Sistemas de Informação</h3>
+        <p class="onde">Universidade do Vale do Sapucaí — UNIVÁS</p>
+        <p>Programação em C, Python e Java, estruturas de dados, banco de dados, redes de computadores,
+        sistemas operacionais e desenvolvimento web.</p>
+      </article>
+
+      <article class="entrada">
+        <p class="quando">2023 — 2024</p>
+        <h3 class="cargo-titulo">Técnico em Informática</h3>
+        <p class="onde">Senac Sul de Minas</p>
+        <p>Montagem e manutenção de computadores, infraestrutura de redes, sistemas Linux, banco de dados e
+        programação web. Inclui certificações da Cisco Networking Academy.</p>
+      </article>
+
+      <article class="entrada">
+        <p class="quando">2020 — 2022</p>
+        <h3 class="cargo-titulo">Ensino Médio</h3>
+        <p class="onde">Escola Estadual Monsenhor José Paulino</p>
+      </article>
+    </section>
+  </div>
+
+</main>
 </body>
 </html>
